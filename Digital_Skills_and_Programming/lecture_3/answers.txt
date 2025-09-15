@@ -1,0 +1,42 @@
+1. CPU Model, Cores, and Speed:
+
+    Model: Intel(R) Core(TM) i5-14400
+    Cores: 10 Cores, 16 Logical Processors
+    Speed: 2.50 GHz Base Speed
+
+2. RAM Type, Model, Speed, and Amount:
+
+    Type: DDR5
+    PartNumber: CMK16GX5M2B5600C36
+    Speed: 5600MHz
+    Amount: 16.0 GB
+
+3. GPU Type and VRAM:
+
+    Model: AMD Radeon RX 6650 XT
+    VRAM: 8 GB GDDR6
+
+4. Firmware/BIOS Version and Date:
+
+    BIOS Version: American Megatrends Inc. 1805
+    Last Updated: 10/30/2024
+
+5 Boot order
+
+    Windows Boot Manager (UEFI)
+    USB Flash Drive
+    NVMe SSD
+    SATA Hard Drive
+    PXE Network Boot
+
+	Yes, the computer is configured to boot from a USB disk.
+
+6. Screen resoluton
+
+    Current Screen Resolution: 1920 x 1080
+    When changing the orientation to Portrait, the desktop display rotates 90 degrees
+    Setting the resolution to 800x600 causes all on-screen elements to be very large and pixelated
+
+7 Monitoring hardware
+
+	Somehow I cannot take screenshoot when Task Manager is open, but I could see a peak when I opened a new tab

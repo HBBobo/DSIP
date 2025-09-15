@@ -1,0 +1,4 @@
+I have 181 drivers
+CPU usage 3%
+RAM usage 10.6/15.7 GB = 10600 MB / 15700 MB (I cannot take schreeshoot while Process Managr is open)
+My browser`s path "C:\Program Files\Mozilla Firefox\firefox.exe"

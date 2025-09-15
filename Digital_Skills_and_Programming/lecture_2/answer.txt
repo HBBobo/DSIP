@@ -1,0 +1,6 @@
+0x77 0x6F 0x72 0x6C 0x64
+0x00001840
+0x0000000A
+0x0000000A
+"This program cannot run on your device" The hex. representation didn't change
+I tred to edit the file, but it says "You need a permission to overwrite this file" (but unfortunately the PowerShell didn't display the eprmissions...)
